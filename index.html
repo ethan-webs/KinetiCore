@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KinetiCore - Engineered for Endurance</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">
+                        <i class="fas fa-shipping-fast me-2"></i>
+                        Free Shipping & 30-Day Trial
+                    </span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#support" class="top-bar-link">
+                        <i class="fas fa-headset me-2"></i>
+                        Support
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand" href="#">
+                    <img src="logo.svg" alt="KinetiCore" class="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#models">Models</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#reviews">Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#support">Support</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Engineered for <span class="text-accent">Endurance</span></h1>
+                    <p class="hero-subtitle">Experience the ultimate in gaming comfort with KinetiCore's precision-engineered chairs. Built for marathon sessions, designed for champions.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary btn-lg me-3">Shop Now</button>
+                        <button class="btn btn-outline-light btn-lg">Watch Demo</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop&crop=center" alt="KinetiCore Gaming Chair" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 360° Viewer Section -->
+    <section class="viewer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Experience Every Angle</h2>
+                    <p class="section-subtitle">Interactive 360° product viewer</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="viewer-container">
+                        <div class="viewer-controls">
+                            <button class="viewer-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                            <div class="viewer-display">
+                                <img id="viewerImage" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop&crop=center" alt="Chair View 1">
+                            </div>
+                            <button class="viewer-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <div class="color-switcher">
+                            <h4>Choose Your Color</h4>
+                            <div class="color-options">
+                                <button class="color-option active" data-color="black" style="background-color: #1C1C1C;"></button>
+                                <button class="color-option" data-color="red" style="background-color: #E63946;"></button>
+                                <button class="color-option" data-color="blue" style="background-color: #457B9D;"></button>
+                                <button class="color-option" data-color="white" style="background-color: #F1FAEE;"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ergonomic Features -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Ergonomic Excellence</h2>
+                    <p class="section-subtitle">Every detail designed for your comfort and performance</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="features-diagram">
+                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600&h=400&fit=crop&crop=center" alt="Chair Features Diagram" class="img-fluid">
+                        <div class="feature-point" style="top: 20%; left: 30%;" data-feature="lumbar">
+                            <div class="feature-dot"></div>
+                            <div class="feature-tooltip">
+                                <h5>Lumbar Support</h5>
+                                <p>Adjustable lumbar cushion for perfect spine alignment</p>
+                            </div>
+                        </div>
+                        <div class="feature-point" style="top: 40%; left: 70%;" data-feature="arms">
+                            <div class="feature-dot"></div>
+                            <div class="feature-tooltip">
+                                <h5>4D Armrests</h5>
+                                <p>Multi-directional adjustment for optimal arm positioning</p>
+                            </div>
+                        </div>
+                        <div class="feature-point" style="top: 60%; left: 50%;" data-feature="seat">
+                            <div class="feature-dot"></div>
+                            <div class="feature-tooltip">
+                                <h5>Memory Foam Seat</h5>
+                                <p>Premium memory foam that adapts to your body shape</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-spine"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Advanced Lumbar Support</h4>
+                                <p>Independently adjustable lumbar cushion with memory foam core for optimal spine alignment during long gaming sessions.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>4D Armrests</h4>
+                                <p>Multi-directional armrest adjustment - up, down, forward, backward, and rotation for perfect positioning.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-weight"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Heavy-Duty Base</h4>
+                                <p>Class 4 gas lift and reinforced aluminum base supporting up to 300lbs with smooth height adjustment.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Breathable Materials</h4>
+                                <p>Premium PU leather with cooling gel memory foam to keep you comfortable during intense gaming marathons.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs -->
+    <section class="specs-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Technical Specifications</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="specs-table">
+                        <table class="table table-dark table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Specification</th>
+                                    <th>Details</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Materials</strong></td>
+                                    <td>Premium PU Leather, Memory Foam, Aluminum Base</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dimensions</strong></td>
+                                    <td>28" W × 28" D × 48-52" H (adjustable)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Weight Capacity</strong></td>
+                                    <td>300 lbs (136 kg)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Seat Height</strong></td>
+                                    <td>17.5" - 21.5" (adjustable)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Recline Range</strong></td>
+                                    <td>90° - 180° with lock mechanism</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Warranty</strong></td>
+                                    <td>5 years on frame, 2 years on parts</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section" id="reviews">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">What Champions Say</h2>
+                    <p class="section-subtitle">Trusted by professional gamers and streamers worldwide</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="testimonial-video">
+                        <div class="video-container">
+                            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&h=400&fit=crop&crop=center" alt="Pro Gamer Testimonial" class="img-fluid">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="testimonials-carousel">
+                        <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="testimonial-card">
+                                        <div class="testimonial-content">
+                                            <p>"After 12-hour streaming sessions, my back used to kill me. The KinetiCore changed everything. The lumbar support is incredible."</p>
+                                        </div>
+                                        <div class="testimonial-author">
+                                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Pro Gamer" class="author-image">
+                                            <div class="author-info">
+                                                <h5>Alex "StreamKing" Rodriguez</h5>
+                                                <span>Professional Streamer</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="testimonial-card">
+                                        <div class="testimonial-content">
+                                            <p>"The build quality is insane. This chair has survived 3 years of daily use and still looks brand new. Worth every penny."</p>
+                                        </div>
+                                        <div class="testimonial-author">
+                                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" alt="Pro Gamer" class="author-image">
+                                            <div class="author-info">
+                                                <h5>Sarah "PixelQueen" Chen</h5>
+                                                <span>Esports Champion</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="testimonial-card">
+                                        <div class="testimonial-content">
+                                            <p>"Finally, a gaming chair that doesn't sacrifice comfort for style. The memory foam is a game-changer for long tournaments."</p>
+                                        </div>
+                                        <div class="testimonial-author">
+                                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Pro Gamer" class="author-image">
+                                            <div class="author-info">
+                                                <h5>Marcus "TechGamer" Johnson</h5>
+                                                <span>Content Creator</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compare Models -->
+    <section class="compare-section" id="models">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Choose Your Champion</h2>
+                    <p class="section-subtitle">Compare our gaming chair models</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop&crop=center" alt="KinetiCore Basic" class="img-fluid">
+                        </div>
+                        <div class="model-content">
+                            <h3>KinetiCore Basic</h3>
+                            <p class="model-price">$299</p>
+                            <ul class="model-features">
+                                <li>Premium PU Leather</li>
+                                <li>Memory Foam Cushioning</li>
+                                <li>3D Armrests</li>
+                                <li>Height Adjustment</li>
+                                <li>2-Year Warranty</li>
+                            </ul>
+                            <button class="btn btn-outline-primary">Choose Basic</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="model-card featured">
+                        <div class="model-badge">Most Popular</div>
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=300&h=200&fit=crop&crop=center" alt="KinetiCore Pro" class="img-fluid">
+                        </div>
+                        <div class="model-content">
+                            <h3>KinetiCore Pro</h3>
+                            <p class="model-price">$449</p>
+                            <ul class="model-features">
+                                <li>Premium PU Leather</li>
+                                <li>Advanced Memory Foam</li>
+                                <li>4D Armrests</li>
+                                <li>Lumbar Support</li>
+                                <li>180° Recline</li>
+                                <li>5-Year Warranty</li>
+                            </ul>
+                            <button class="btn btn-primary">Choose Pro</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop&crop=center" alt="KinetiCore Elite" class="img-fluid">
+                        </div>
+                        <div class="model-content">
+                            <h3>KinetiCore Elite</h3>
+                            <p class="model-price">$599</p>
+                            <ul class="model-features">
+                                <li>Premium PU Leather</li>
+                                <li>Gel Memory Foam</li>
+                                <li>4D Armrests</li>
+                                <li>Advanced Lumbar</li>
+                                <li>180° Recline</li>
+                                <li>RGB Lighting</li>
+                                <li>Lifetime Warranty</li>
+                            </ul>
+                            <button class="btn btn-outline-primary">Choose Elite</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <img src="logo.svg" alt="KinetiCore" class="footer-logo">
+                        <p>Engineered for endurance. Built for champions.</p>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Shop</h5>
+                    <ul class="footer-links">
+                        <li><a href="#models">All Models</a></li>
+                        <li><a href="#models">Basic</a></li>
+                        <li><a href="#models">Pro</a></li>
+                        <li><a href="#models">Elite</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#support">Contact Us</a></li>
+                        <li><a href="#support">Warranty</a></li>
+                        <li><a href="#support">Returns</a></li>
+                        <li><a href="#support">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Connect</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright">© 2025 KinetiCore. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p class="developer">Developed by <a href="https://RiverTheme.com" target="_blank" class="text-accent">RiverTheme</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
